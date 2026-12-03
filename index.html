@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Third Eye Digital - Security Audits, Infrastructure Hardening & Technical Services | Yorkshire</title>
-    <meta name="description" content="Professional security audits and infrastructure hardening in Leeds. Protect your business from attacks, data breaches, and ransomware. Website optimization, migrations, automation. Fixed pricing, expert delivery.">
+    <title>Third Eye Digital | Bespoke Digital Security & Infrastructure</title>
+    <meta name="description" content="Bespoke digital security, infrastructure, website performance, backup, migration and automation services. Practical protection, tailored to your business.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
@@ -15,7 +15,7 @@
       "@context": "https://schema.org",
       "@type": "ProfessionalService",
       "name": "Third Eye Digital",
-      "description": "Professional technical services for small businesses including security audits, website optimization, migrations, automation, and infrastructure management.",
+      "description": "Bespoke digital security, infrastructure, website performance, backup, migration and automation services tailored to each client.",
       "url": "https://thirdeyedigital.co.uk",
       "email": "hosting@thirdeyedigital.co.uk",
       "address": {
@@ -33,35 +33,14 @@
         "@type": "Country",
         "name": "United Kingdom"
       },
-      "priceRange": "£200-£1000",
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
-        "name": "Technical Services",
+        "name": "Bespoke Digital Services",
         "itemListElement": [
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Security Audit",
-              "description": "Comprehensive security assessment of websites and web applications"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Website Speed Optimization",
-              "description": "Performance optimization for faster loading websites"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Domain & Email Migration",
-              "description": "Zero-downtime migration to Cloudflare and Migadu"
-            }
-          }
+          {"@type": "OfferCatalog", "name": "Security and resilience"},
+          {"@type": "OfferCatalog", "name": "Digital infrastructure"},
+          {"@type": "OfferCatalog", "name": "Websites and performance"},
+          {"@type": "OfferCatalog", "name": "Automation and integrations"}
         ]
       }
     }
@@ -203,7 +182,7 @@
 
         .services-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            grid-template-columns: repeat(3, minmax(0, 1fr));
             gap: 2rem;
             padding: 4rem 0;
         }
@@ -391,8 +370,21 @@
         }
 
         .contact-value {
+            color: var(--text);
+            font-family: var(--sans);
+            font-size: 0.95rem;
+        }
+
+        .contact-value a {
+            color: inherit;
+            text-decoration: none;
+            border-bottom: 1px solid var(--border);
+            transition: color 0.2s ease, border-color 0.2s ease;
+        }
+
+        .contact-value a:hover {
             color: var(--accent);
-            font-family: var(--mono);
+            border-color: var(--accent);
         }
 
         .contact-form {
@@ -507,7 +499,12 @@
             color: var(--text-dim);
         }
 
+        @media (max-width: 1000px) {
+            .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+
         @media (max-width: 768px) {
+            .services-grid { grid-template-columns: 1fr; }
             .contact-grid {
                 grid-template-columns: 1fr;
                 gap: 2rem;
@@ -590,10 +587,10 @@
     <section class="hero">
         <div class="container">
             <h1>Secure Your Infrastructure.<br><span class="highlight">Optimize Performance.</span><br>Sleep Better.</h1>
-            <p class="subtitle">Expert security audits, infrastructure hardening, and performance optimization for businesses that take their digital presence seriously. Based in Yorkshire, protecting UK businesses from threats they don't see coming.</p>
+            <p class="subtitle">Practical digital security and technical services, shaped around the way you work. From protecting your data and infrastructure to improving websites and connecting the tools your business relies on.</p>
             <div class="cta-section">
-                <a href="#services" class="btn">View Services</a>
-                <a href="#contact" class="btn btn-secondary">Get Started</a>
+                <a href="#services" class="btn">What We Do</a>
+                <a href="#contact" class="btn btn-secondary">Discuss Your Requirements</a>
             </div>
         </div>
     </section>
@@ -602,29 +599,10 @@
         <div class="container">
             <div class="retainer-card" style="border-color: var(--warning);">
                 <div class="retainer-content">
-                    <div class="badge" style="background: var(--warning);">Security Reality Check</div>
-                    <h2 class="retainer-title">Your Website Is Being Attacked Right Now</h2>
-                    <p class="service-description" style="font-size: 1.125rem; margin-bottom: 2rem;">Automated bots scan millions of websites daily looking for vulnerabilities. Outdated plugins, weak passwords, misconfigured SSL, missing security headers - attackers find these in seconds. Most business owners don't know they've been compromised until customer data is leaked or Google blacklists their site.</p>
-                    <div class="retainer-features" style="margin-bottom: 2rem;">
-                        <div>
-                            <h3 style="color: var(--warning); margin-bottom: 1rem;">Common Threats We Stop:</h3>
-                            <div class="service-features">
-                                <li>Brute force attacks on admin panels</li>
-                                <li>SQL injection exploits</li>
-                                <li>Malware injection via outdated plugins</li>
-                            </div>
-                        </div>
-                        <div>
-                            <h3 style="color: var(--warning); margin-bottom: 1rem;">What Happens If You're Hit:</h3>
-                            <div class="service-features">
-                                <li>Customer data stolen, reputation destroyed</li>
-                                <li>Google blacklist = zero traffic overnight</li>
-                                <li>Ransom demands, complete data loss</li>
-                            </div>
-                        </div>
-                    </div>
-                    <p style="font-size: 1rem; color: var(--text-dim); margin-bottom: 1.5rem;">Security isn't optional. It's not expensive compared to the cost of a breach. Start with a comprehensive audit to know where you stand, then implement proper hardening and monitoring. Or ignore it and hope you're not next.</p>
-                    <a href="#services" class="btn" style="border-color: var(--warning); color: var(--warning);">See Security Services →</a>
+                    <div class="badge" style="background: var(--warning);">A changing threat landscape</div>
+                    <h2 class="retainer-title">The tools are changing. Your security should too.</h2>
+                    <p class="service-description" style="font-size: 1.125rem; margin-bottom: 1.5rem;">Automated attacks are not new, but AI is changing their scale and accessibility. More capable tools and autonomous agents can make it easier to discover weaknesses, probe exposed systems and exploit poor security practices. The potential is real — and businesses of every size need to take it seriously.</p>
+                    <p class="service-description" style="font-size: 1.05rem; margin-bottom: 0;">Most effective security starts with the same foundations: understand what you have, reduce unnecessary exposure, control access, keep systems maintained and make sure your data can be recovered. But there is no universal template. Every environment, business and risk profile is different. We use those foundations to build a practical, personalised approach to protecting your systems and data.</p>
                 </div>
             </div>
         </div>
@@ -632,162 +610,70 @@
 
     <section id="services">
         <div class="container">
-            <h2 class="section-title">Services</h2>
-            <p class="section-subtitle">Productized technical services designed to solve specific problems. Clear pricing, professional delivery.</p>
-            
+            <h2 class="section-title">What We Do</h2>
+            <p class="section-subtitle">A selection of the areas we can help with. Projects are scoped around your setup, priorities and level of protection required — not squeezed into a one-size-fits-all package.</p>
             <div class="services-grid">
                 <div class="service-card">
-                    <div class="service-header">
-                        <div>
-                            <h3 class="service-title">Security Audit</h3>
-                        </div>
-                        <div class="service-price">£600-1000</div>
-                    </div>
-                    <p class="service-description">Your website is under constant attack. Most businesses don't know they've been compromised until it's too late. Comprehensive security assessment finds vulnerabilities before attackers do - delivered as actionable report with prioritized fixes.</p>
+                    <div class="service-header"><h3 class="service-title">Security & Risk Reviews</h3></div>
+                    <p class="service-description">Understand where you are exposed and what deserves attention first. We review websites, applications and digital environments, then set out clear, prioritised recommendations.</p>
                     <ul class="service-features">
-                        <li>Automated + manual penetration testing</li>
-                        <li>SQL injection, XSS, CSRF vulnerability scanning</li>
-                        <li>SSL/TLS configuration and certificate analysis</li>
-                        <li>Security headers implementation review</li>
-                        <li>Critical findings flagged for immediate action</li>
-                        <li>Optional: We implement the fixes (quoted separately)</li>
+                        <li>Website and application security reviews</li>
+                        <li>Configuration, access and exposure checks</li>
+                        <li>Practical remediation priorities</li>
+                        <li>Guidance shaped around your actual risks</li>
                     </ul>
-                    <div class="service-meta">Delivery: 3-5 business days</div>
                 </div>
-
                 <div class="service-card">
-                    <div class="service-header">
-                        <div>
-                            <h3 class="service-title">Website Speed Optimization</h3>
-                        </div>
-                        <div class="service-price">£600-900</div>
-                    </div>
-                    <p class="service-description">Make your site faster. Better rankings, better conversions, better user experience. Guaranteed measurable improvement.</p>
+                    <div class="service-header"><h3 class="service-title">Infrastructure & Security Hardening</h3></div>
+                    <p class="service-description">Strengthen the systems your business depends on. Improve the security and reliability of websites, servers, accounts and the connections between them.</p>
                     <ul class="service-features">
-                        <li>PageSpeed analysis and optimization</li>
-                        <li>Image compression and optimization</li>
-                        <li>Caching implementation</li>
-                        <li>CDN setup via Cloudflare</li>
-                        <li>Before/after performance metrics</li>
+                        <li>DNS, domain and Cloudflare configuration</li>
+                        <li>SSL/TLS, HTTPS and security settings</li>
+                        <li>Server configuration and access controls</li>
+                        <li>Account security and sensible permissions</li>
                     </ul>
-                    <div class="service-meta">Delivery: 3-7 business days</div>
                 </div>
-
                 <div class="service-card">
-                    <div class="service-header">
-                        <div>
-                            <h3 class="service-title">SSL & Security Hardening</h3>
-                        </div>
-                        <div class="service-price">£200-300</div>
-                    </div>
-                    <p class="service-description">An unsecured website loses customer trust instantly. Proper SSL, forced HTTPS, security headers, and server hardening aren't optional anymore - they're baseline requirements for doing business online.</p>
+                    <div class="service-header"><h3 class="service-title">Backups & Recovery</h3></div>
+                    <p class="service-description">Plan for the day something goes wrong. Build backup arrangements that protect important data and make recovery a tested process rather than an assumption.</p>
                     <ul class="service-features">
-                        <li>SSL certificate setup (Let's Encrypt or Cloudflare)</li>
-                        <li>Force HTTPS across entire site (no mixed content)</li>
-                        <li>Security headers: HSTS, CSP, X-Frame-Options, etc.</li>
-                        <li>Server hardening and access controls</li>
-                        <li>A+ SSL rating guaranteed (verified at SSL Labs)</li>
+                        <li>Encrypted backup planning and configuration</li>
+                        <li>Separate or redundant backup destinations</li>
+                        <li>Backup integrity and recovery checks</li>
+                        <li>Practical disaster recovery planning</li>
                     </ul>
-                    <div class="service-meta">Delivery: 2-3 business days</div>
                 </div>
-
                 <div class="service-card">
-                    <div class="service-header">
-                        <div>
-                            <h3 class="service-title">Domain & Email Migration</h3>
-                        </div>
-                        <div class="service-price">£400-750</div>
-                    </div>
-                    <p class="service-description">Migrate domains and email without downtime. Cloudflare DNS setup, Migadu email configuration, full migration support.</p>
+                    <div class="service-header"><h3 class="service-title">Websites & Performance</h3></div>
+                    <p class="service-description">Make your online presence faster, more reliable and easier to maintain, while keeping security in view.</p>
                     <ul class="service-features">
-                        <li>Domain transfer to Cloudflare (or registrar of choice)</li>
-                        <li>DNS configuration and testing</li>
-                        <li>Email migration to Migadu (or alternative)</li>
-                        <li>MX record setup and verification</li>
-                        <li>Zero downtime migration process</li>
+                        <li>Website performance reviews and optimisation</li>
+                        <li>Image, caching and delivery improvements</li>
+                        <li>Cloudflare and CDN configuration</li>
+                        <li>Website maintenance and technical troubleshooting</li>
                     </ul>
-                    <div class="service-meta">Delivery: 5-10 business days</div>
                 </div>
-
                 <div class="service-card">
-                    <div class="service-header">
-                        <div>
-                            <h3 class="service-title">Backup & Disaster Recovery</h3>
-                        </div>
-                        <div class="service-price">£250-500</div>
-                    </div>
-                    <p class="service-description">Ransomware doesn't care about your business. Server failures don't wait for convenient timing. Automated backup system with verified restoration means you can recover from any disaster - hacks, crashes, human error.</p>
+                    <div class="service-header"><h3 class="service-title">Domains, Email & Migration</h3></div>
+                    <p class="service-description">Get control of the foundations behind your online identity. Plan and carry out domain, DNS, hosting and email changes with care.</p>
                     <ul class="service-features">
-                        <li>Encrypted automated backups (daily/weekly/monthly)</li>
-                        <li>Geographically redundant storage locations</li>
-                        <li>Regular backup integrity testing and verification</li>
-                        <li>Documented restoration procedures (tested, not theoretical)</li>
-                        <li>Protection against ransomware and data loss</li>
-                        <li>Optional: Monthly monitoring and reporting (retainer)</li>
+                        <li>Domain and DNS configuration</li>
+                        <li>Business email setup and migration</li>
+                        <li>Email authentication and delivery checks</li>
+                        <li>Hosting and infrastructure transitions</li>
                     </ul>
-                    <div class="service-meta">Delivery: 3-5 business days</div>
                 </div>
-
                 <div class="service-card">
-                    <div class="service-header">
-                        <div>
-                            <h3 class="service-title">Business Automation</h3>
-                        </div>
-                        <div class="service-price">from £550</div>
-                    </div>
-                    <p class="service-description">Connect your tools, automate repetitive tasks. Zapier, Make, n8n workflows that save you hours every week.</p>
+                    <div class="service-header"><h3 class="service-title">Automation, Integrations & Support</h3></div>
+                    <p class="service-description">Reduce repetitive work and keep your systems running smoothly. We connect the tools you already use, build practical automations and provide ongoing technical support shaped around your business.</p>
                     <ul class="service-features">
-                        <li>Process analysis and automation design</li>
-                        <li>Workflow implementation (per automation)</li>
-                        <li>CRM, email, calendar, social media integrations</li>
-                        <li>Testing and handover documentation</li>
-                        <li>Common: CRM sync, social posting, booking automation</li>
+                        <li>Workflow design and process automation</li>
+                        <li>CRM, email, calendar and service integrations</li>
+                        <li>Custom bots, notifications and task flows</li>
+                        <li>Testing, documentation and handover</li>
+                        <li>Ongoing maintenance and technical support</li>
+                        <li>Security, performance and configuration reviews</li>
                     </ul>
-                    <div class="service-meta">Delivery: 5-7 business days per workflow</div>
-                </div>
-
-                <div class="service-card">
-                    <div class="service-header">
-                        <div>
-                            <h3 class="service-title">Telegram Bot Implementation</h3>
-                        </div>
-                        <div class="service-price">£850+</div>
-                    </div>
-                    <p class="service-description">Custom Telegram bot for customer service, bookings, notifications, or e-commerce. Automated support that works 24/7.</p>
-                    <ul class="service-features">
-                        <li>Requirements analysis and bot design</li>
-                        <li>Custom bot development</li>
-                        <li>Integration with your systems</li>
-                        <li>Testing and deployment</li>
-                        <li>Optional: Secure encrypted hosting (£50/month)</li>
-                    </ul>
-                    <div class="service-meta">Delivery: 10-15 business days</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="retainer-section">
-        <div class="container">
-            <div class="retainer-card">
-                <div class="retainer-content">
-                    <div class="badge">Monthly Retainer</div>
-                    <h2 class="retainer-title">Ongoing Security & Infrastructure Monitoring</h2>
-                    <div class="retainer-price">from £200/month</div>
-                    <p class="service-description">Threats don't take holidays. For clients who want continuous protection - we monitor your infrastructure, catch security issues before they become breaches, and handle routine maintenance so you can focus on business.</p>
-                    <div class="retainer-features">
-                        <div class="service-features">
-                            <li>Monthly security scans</li>
-                            <li>Performance monitoring</li>
-                            <li>Backup verification</li>
-                        </div>
-                        <div class="service-features">
-                            <li>SSL certificate renewal</li>
-                            <li>Priority support response</li>
-                            <li>Monthly status reports</li>
-                        </div>
-                    </div>
-                    <a href="#contact" class="btn">Enquire About Retainer</a>
                 </div>
             </div>
         </div>
@@ -795,33 +681,28 @@
 
     <section class="process-section">
         <div class="container">
-            <h2 class="section-title">How It Works</h2>
-            <p class="section-subtitle">Straightforward process. Clear communication, realistic timelines, professional delivery.</p>
-            <div style="text-align: center; margin: 2rem 0 3rem; padding: 2rem; border: 2px solid var(--border); background: var(--surface);">
-                <h3 style="font-size: 1.75rem; font-weight: 700; margin-bottom: 0.5rem;">Professional Technical Services. <span style="color: var(--accent);">Fixed Pricing.</span> Clear Deliverables.</h3>
-                <p style="color: var(--text-dim); margin-top: 1rem;">No hourly billing. No scope creep. You know exactly what you're getting and what it costs.</p>
-            </div>
-            
+            <h2 class="section-title">A Bespoke Approach</h2>
+            <p class="section-subtitle">The foundations may be familiar. The right solution for your business is not assumed.</p>
             <div class="process-steps">
                 <div class="step">
                     <div class="step-number">01</div>
-                    <h3 class="step-title">Submit Enquiry</h3>
-                    <p class="step-description">Fill out the contact form with your requirements. I'll respond within 24 hours to confirm scope, pricing, and timeline.</p>
+                    <h3 class="step-title">Understand</h3>
+                    <p class="step-description">We start with your current setup, the data and systems that matter, and the problems you want to solve.</p>
                 </div>
                 <div class="step">
                     <div class="step-number">02</div>
-                    <h3 class="step-title">Confirm & Pay</h3>
-                    <p class="step-description">Once you're happy with the quote, payment options include PayPal, bank transfer, or cryptocurrency. Work begins as soon as payment clears.</p>
+                    <h3 class="step-title">Assess</h3>
+                    <p class="step-description">We identify the practical requirements, risks, dependencies and priorities before recommending a way forward.</p>
                 </div>
                 <div class="step">
                     <div class="step-number">03</div>
-                    <h3 class="step-title">Delivery</h3>
-                    <p class="step-description">Work gets done within stated timeframe. You receive all deliverables (reports, configurations, documentation) as specified.</p>
+                    <h3 class="step-title">Design & Deliver</h3>
+                    <p class="step-description">You receive a clear proposal for work tailored to your environment, with agreed scope and deliverables.</p>
                 </div>
                 <div class="step">
                     <div class="step-number">04</div>
-                    <h3 class="step-title">Follow-Up</h3>
-                    <p class="step-description">Need ongoing support? Consider the monthly retainer. Need another service? Just get in touch. One-off projects are completely fine too.</p>
+                    <h3 class="step-title">Support</h3>
+                    <p class="step-description">Where it makes sense, we can provide follow-up, maintenance or ongoing monitoring as your needs change.</p>
                 </div>
             </div>
         </div>
@@ -829,30 +710,30 @@
 
     <section id="contact" class="contact-section">
         <div class="container">
-            <h2 class="section-title">Get Started</h2>
-            <p class="section-subtitle">Fill out the form below with your requirements. We'll respond within 24 hours with a quote and timeline.</p>
+            <h2 class="section-title">Let’s Talk About What You Need</h2>
+            <p class="section-subtitle">Have a specific concern, a project in mind, or simply want to understand where to start? Tell us a little about it. We’ll discuss your requirements and shape a solution around your business.</p>
             
             <div class="contact-grid">
                 <div class="contact-info">
-                    <h3>Contact Information</h3>
-                    <p>For urgent enquiries or if you prefer direct contact:</p>
+                    <h3>Contact Third Eye Digital</h3>
+                    <p>Every engagement starts with a conversation. There is no fixed package to choose from — just tell us what you are trying to achieve.</p>
                     
                     <div class="contact-detail">
                         <span class="contact-label">Email</span>
-                        <span class="contact-value"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="8ae2e5f9fee3e4edcafee2e3f8eeeff3efeee3ede3feebe6a4e9e5a4ffe1">[email&#160;protected]</a></span>
+                        <span class="contact-value"><a href="mailto:contact@thirdeyedigital.co.uk">contact@thirdeyedigital.co.uk</a></span>
                     </div>
                     
                     <div class="contact-detail">
                         <span class="contact-label">Location</span>
-                        <span class="contact-value">Yorkshire, England.</span>
+                        <span class="contact-value">Leeds, Yorkshire, England.</span>
                     </div>
                     
                     <div class="contact-detail">
-                        <span class="contact-label">Response</span>
-                        <span class="contact-value">&lt; 24 hours</span>
+                        <span class="contact-label">Approach</span>
+                        <span class="contact-value">Personalised, by design</span>
                     </div>
 
-                    <p style="margin-top: 2rem; font-size: 0.9rem;">All services can be delivered remotely. UK-based clients preferred but international projects considered on case-by-case basis.</p>
+                    <p style="margin-top: 2rem; font-size: 0.9rem;">Based in Yorkshire, working remotely with businesses across the UK. Other locations considered depending on the project.</p>
                 </div>
 
                 <div class="contact-form">
@@ -868,18 +749,17 @@
                         </div>
 
                         <div class="form-group">
-                            <label for="service">Service Required</label>
+                            <label for="service">What would you like help with?</label>
                             <select id="service" name="service" required>
-                                <option value="">Select a service...</option>
-                                <option value="security-audit">Security Audit (£600-1000)</option>
-                                <option value="speed-optimization">Website Speed Optimization (£600-900)</option>
-                                <option value="ssl-hardening">SSL & Security Hardening (£200-300)</option>
-                                <option value="migration">Domain & Email Migration (£400-750)</option>
-                                <option value="backup">Backup & Disaster Recovery (£250-500)</option>
-                                <option value="automation">Business Automation (from £550/workflow)</option>
-                                <option value="telegram-bot">Telegram Bot Implementation (£850+)</option>
-                                <option value="retainer">Monthly Retainer (from £200/month)</option>
-                                <option value="custom">Custom Project (Need Quote)</option>
+                                <option value="">Choose an area, or select bespoke project...</option>
+                                <option value="Security and risk review">Security and risk review</option>
+                                <option value="Infrastructure and security hardening">Infrastructure and security hardening</option>
+                                <option value="Backups and recovery">Backups and recovery</option>
+                                <option value="Website and performance">Website and performance</option>
+                                <option value="Domains, email and migration">Domains, email and migration</option>
+                                <option value="Automation and integrations">Automation and integrations</option>
+                                <option value="Ongoing technical support">Ongoing technical support</option>
+                                <option value="Bespoke project / not sure yet">Bespoke project / not sure yet</option>
                             </select>
                         </div>
 
@@ -890,15 +770,15 @@
 
                         <div class="form-group">
                             <label for="details">Project Details</label>
-                            <textarea id="details" name="details" placeholder="What do you need? Current setup? Any specific requirements or constraints?" required></textarea>
+                            <textarea id="details" name="details" placeholder="Tell us what you are trying to achieve, what you currently use, and any concerns or constraints. It is fine if you are not sure where to start." required></textarea>
                         </div>
 
                         <div class="form-group">
-                            <label for="timeline">Preferred Timeline</label>
-                            <input type="text" id="timeline" name="timeline" placeholder="e.g., ASAP, Within 2 weeks, Flexible">
+                            <label for="timeline">Anything else? (optional)</label>
+                            <input type="text" id="timeline" name="timeline" placeholder="Timing, priorities or anything useful to know">
                         </div>
 
-                        <button type="submit" class="btn form-submit">Submit Enquiry</button>
+                        <button type="submit" class="btn form-submit">Send Enquiry</button>
                     </form>
                 </div>
             </div>
@@ -908,12 +788,12 @@
     <footer>
         <div class="container">
             <div class="footer-content">
-                © 2025 Third Eye Digital // Technical Services & Infrastructure // Leeds, Yorkshire, UK
+                © 2026 Third Eye Digital // Bespoke Digital Security & Infrastructure // Yorkshire, UK
             </div>
         </div>
     </footer>
 
-    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+    <script>
         document.getElementById('serviceForm').addEventListener('submit', function(e) {
             e.preventDefault();
             
@@ -921,13 +801,13 @@
             const data = Object.fromEntries(formData);
             
             // Construct mailto link
-            const subject = `Service Enquiry: ${data.service}`;
+            const subject = `Bespoke Enquiry: ${data.service}`;
             const body = `
 Name: ${data.name}
 Email: ${data.email}
 Service: ${data.service}
 Website: ${data.website || 'N/A'}
-Timeline: ${data.timeline || 'Not specified'}
+Additional information: ${data.timeline || 'None supplied'}
 
 Project Details:
 ${data.details}
@@ -938,5 +818,5 @@ ${data.details}
             window.location.href = mailtoLink;
             
             // Show confirmation
-            alert('Opening your email client... If it doesn\'t open automatically, please email hosting@thirdeyedigital.co.uk directly.');
+            alert('Opening your email client. If it does not open automatically, email contact@thirdeyedigital.co.uk directly.');
         })
